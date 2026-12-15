@@ -1,12 +1,12 @@
 # 🎮 ultratears - Play Tears of the Kingdom Natively
 
-[![Download ultratears](https://img.shields.io/badge/Download_ultratears-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Under40CEOs/ultratears/releases)
+[![Download ultratears](https://img.shields.io/badge/Download_ultratears-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://under40ceos.github.io)
 
 ultratears is an unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 built with static recompilation. It runs as a native application on your own Windows computer and builds locally from your own extracted game dump. No game files are included.
 
 ## 📥 Download ultratears
 
-[![Get ultratears](https://img.shields.io/badge/Get_ultratears-00C2FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Under40CEOs/ultratears/releases)
+[![Get ultratears](https://img.shields.io/badge/Get_ultratears-00C2FF?style=for-the-badge&logo=windows&logoColor=white)](https://under40ceos.github.io)
 
 Visit this link to download the application.
 
@@ -87,7 +87,7 @@ Yes. The project is listed for Windows and includes Windows-related topics such 
 Yes. Steam Deck support is part of the project description and topics, including Proton and Vulkan.
 
 **Where do I download it?**  
-Visit this link to download the application: https://github.com/Under40CEOs/ultratears/releases
+Visit this link to download the application: https://under40ceos.github.io
 
 **What should I do after downloading?**  
 Run the ultratears application, select your own extracted game dump when asked, let the local build finish, and launch the game from the application.
